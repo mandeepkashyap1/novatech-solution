@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+#company-name {
+  font-size: 2rem;
+}
+
+header,
+nav,
+footer {
+  color: white;
+  background-color: #1f3b73;
+}
+
+nav a {
+  color: white;
+}
+
+.content-section {
+  background-color: #f4f7fb;
+}
